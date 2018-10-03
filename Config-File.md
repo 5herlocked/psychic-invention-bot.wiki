@@ -66,3 +66,36 @@ The Config needs to be filled out in the following manner:
     <!-- Roles and emotes need to be at the same index position -->
 </Config>
 ```
+When filling in the config file, you need to make sure that the Roles and their corresponding emotes are the the same position with reference to each other.
+
+For example, 
+if you want Role A to be managed by Emote Z, Role B by Emote Y and Role C by Emote X, the Config file will be like so:
+```
+<Roles>
+    <Channels>A,B,C</Channels>
+</Roles>
+<Emotes>
+    <Channels>Z,Y,X</Channels>
+</Emotes>
+```
+For Multiple Servers,
+On Server 1 Watching Message 123 in Channel 456:
+Role A -> Emote X, Role B -> Emote Y, Role C -> Emote Z
+On Server 2 Watching Message 741 in Channel 852:
+Role D -> Emote W, Role E -> Emote V, Role F -> Emote U
+
+The Config will look like so:
+```
+<Guilds>1,2</Guilds>
+<Channels>456,852</Channels>
+<Messages>123,741</Messages>
+<Roles>
+    <Channels>A,B,C</Channels>
+    <Channels>D,E,F</Channels>
+</Roles>
+<Emotes>
+    <Channels>X,Y,Z</Channels>
+    <Channels>W,V,U</Channels>
+</Emotes>
+```
+Upon correct configuration, the bot will work as expected on any platform that supports the `.NET Core`.
