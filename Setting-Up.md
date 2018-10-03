@@ -17,3 +17,5 @@ After you have the **Client ID** and the **API Token**, you are ready to add a b
 To add the bot to the server, you need to use this link:
 
 `https://discordapp.com/api/oauth2/authorize?client_id=<Your Client ID>&scope=bot&permissions=268435456`
+
+The permissions integer in this case allows the Bot to **Manage Roles**.
