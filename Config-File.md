@@ -80,8 +80,11 @@ if you want Role A to be managed by Emote Z, Role B by Emote Y and Role C by Emo
 ```
 For Multiple Servers,
 On Server 1 Watching Message 123 in Channel 456:
+
 Role A -> Emote X, Role B -> Emote Y, Role C -> Emote Z
+
 On Server 2 Watching Message 741 in Channel 852:
+
 Role D -> Emote W, Role E -> Emote V, Role F -> Emote U
 
 The Config will look like so:
