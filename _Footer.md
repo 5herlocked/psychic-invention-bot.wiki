@@ -1,0 +1,1 @@
+Credit for the DSharp+ API goes to the developers. You can visit them at [DSharp+ Documentation](https://dsharpplus.emzi0767.com)
