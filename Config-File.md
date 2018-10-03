@@ -10,13 +10,59 @@ You will need the following things to complete the Config file:
 * Emote IDs to watch
 * Role IDs to manage
 ***
+
 ## Getting the requirements
+
+To get any of the IDs you will need the Discord Developer Mode enabled.
+
+You can do this by,
+navigating to `User Settings > Appearance > Advance > Developer Mode` and enabling **Developer Mode**.
 
 ### API Token
 To get the API Token for your bot, you will have to go to the [Discord Dev Portal](https://discordapp.com/developers/applications/) and go to the bot you created in [Setting Up](Setting-Up) then press the copy button under the **Token**.
 
 ### Server ID
-Make sure you have the Discord Developer Mode enabled and then just right click on any server to see the `Copy ID` option at the bottom of the right-click menu.
+Right click on any server to see the `Copy ID` option at the bottom of the right-click menu.
 
-To enable Developer Mode,
-go to `User Settings > Appearance > Advance > Developer Mode` and enable it.
+### Message ID
+Right click on the message you want to watch and click on Copy ID.
+
+### Channel ID
+In Discord Chat, type in `\#<channel_name>` to get the Channel ID. This will be similar to `<#some_18_digit_number>` you only need the number nothing else.
+
+### Emote ID
+In Discord Chat, type in `\:<emote_name>:` to get the emote ID. This will be similar to `<:emote_name:some_18_digit_number>` you only need the number.
+
+### Role ID
+On the server, make sure that the role you want to watch is mentionable by **anyone** and then type into Chat, `\@<Role_Name>`. This will retrun something similar to `<@&some_18_digit_number>` you only need the number.
+
+***
+
+## Filling in the Config File
+The included template will allow the bot to work on multiple servers while observing one message per server. The roles that can be managed per server is not limited.
+
+The Config needs to be filled out in the following manner:
+```
+<?xml version="1.0" encoding="utf-8"?>
+<Config>
+    <!-- Discord API Token -->
+    <Token> API Token </Token>
+    <!-- Guilds to Watch -->
+    <Guilds> Server IDs separated by commas </Guilds>
+    <!-- Channel to Watch -->
+    <Channels> Channel IDs separated by commas </Channels>
+    <!-- Message to Watch -->
+    <Messages> Message IDs separated by commas </Messages>
+    <!-- Roles to manage put roles for different guilds in different sub-channels -->
+    <!-- Roles -->
+    <Roles>
+        <Channel> Role IDs separated by commas </Channel>
+    </Roles>
+    <!-- Emotes to watch put emotes for different guilds in different sub-channels -->
+    <!-- emotes -->
+    <Emotes>
+        <Channel> Emote IDs separated by commas </Channel>
+    </Emotes>
+    <!-- Roles and emotes need to be at the same index position -->
+</Config>
+```
